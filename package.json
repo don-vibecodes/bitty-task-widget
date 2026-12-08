@@ -1,6 +1,8 @@
 {
   "name": "task-widget",
   "version": "1.0.0",
+  "description": "Bitty: a floating desktop task widget with a pixel robot buddy.",
+  "author": "Swarna",
   "private": true,
   "main": "main.js",
   "scripts": {
