@@ -9,8 +9,11 @@ Bitty is a floating desktop task widget with a pixel robot buddy. It sits on top
 - **Click Bitty** to open a small popup with your open tasks, overdue first.
 - **Add a task with +**: enter the task, who asked, and a due date.
 - **Tick a task** to strike it through and mark it done.
-- **Double-click Bitty** to open the full app.
-- Drag Bitty anywhere on screen. Tasks are saved to a local JSON file.
+- **Double-click Bitty** to open the full app, with three views:
+  - **Board:** To Do, In Progress, Waiting and Done columns. Drag cards between them.
+  - **List:** every task, sortable by due date or status, with search.
+  - **Weekly:** this week's tasks by day, overdue in red, with previous and next week.
+- Drag Bitty anywhere on screen. Tasks are saved to a local JSON file, and the widget and full app stay in sync.
 
 ## Run it
 
@@ -27,7 +30,8 @@ npm start
 - Plain HTML, CSS and JavaScript (no framework)
 - Local JSON file for storage
 
-## Status
+## Roadmap
 
-- **Phase 1:** floating widget, done.
-- **Phase 2:** full task board, next.
+- Reminders
+- Monthly overview
+- Notes on tasks
